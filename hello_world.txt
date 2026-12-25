@@ -1,2 +1,2 @@
 Hello World!
-Bazzite Push
+Ubuntu Push
